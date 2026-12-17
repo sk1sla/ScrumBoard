@@ -1,0 +1,28 @@
+# Build directories
+/build/
+/GUI/build/
+
+# Qt Creator
+**/.qtcreator/
+*.user
+*.user.*
+
+# Cache
+.cache/
+
+# CMake generated files
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+compile_commands.json
+
+# Compiled files
+*.o
+*.obj
+*.exe
+*.dll
+*.so
+*.a
+
+# Application data
+/data.json
